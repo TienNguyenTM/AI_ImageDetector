@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+datasets/
+heatmaps/
+*.pt
+*.zip
+*.rar
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
