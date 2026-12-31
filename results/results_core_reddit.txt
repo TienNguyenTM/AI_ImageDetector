@@ -1,0 +1,30 @@
+train 14157 (real 6793, fake 7364)  val 1572
+[center] best val balanced acc 88.34 at epoch 39
+[both] best val balanced acc 92.32 at epoch 40
+[tiles_mean] best val balanced acc 94.51 at epoch 40
+[tiles_vote] best val balanced acc 87.52 at epoch 40
+[tiles_attn] best val balanced acc 93.48 at epoch 40
+
+method            core_test AP/bal    reddit_test AP/bal
+center              95.06 /  84.76        90.38 /  80.40
+both                98.23 /  91.67        95.46 /  89.03
+tiles_mean          98.04 /  88.53        97.33 /  92.80
+tiles_vote          92.54 /  81.39        97.21 /  92.83
+tiles_attn          97.69 /  86.01        92.73 /  86.97
+
+real_ok / fake_ok at threshold 0.5
+center           core_test  78.1/ 91.4   reddit_test  90.0/ 70.8
+both             core_test  88.3/ 95.0   reddit_test  93.1/ 85.0
+tiles_mean       core_test  79.6/ 97.5   reddit_test  93.9/ 91.7
+tiles_vote       core_test  65.8/ 97.0   reddit_test  91.4/ 94.3
+tiles_attn       core_test  75.0/ 97.0   reddit_test  88.5/ 85.5
+
+per source (% correct)        center        both  tiles_mean  tiles_vote  tiles_attn
+fake gpt-image-1.5 (656)        91.0        98.2        98.0        95.4        96.5
+fake gpt-image-2 (44)           75.0        88.6        84.1        81.8        84.1
+fake nano-banana-pro (386)        85.2        95.6        97.7        99.5        96.9
+fake midjourney-7 (300)         96.3        96.0        99.3        99.7        99.7
+real imagenet (1500)            60.3        80.4        61.3        32.6        56.1
+real docci (1500)               95.9        96.2        97.9        98.9        93.9
+real reddit-real (1500)         90.0        93.1        93.9        91.4        88.5
+fake reddit-fake (1500)         70.8        85.0        91.7        94.3        85.5

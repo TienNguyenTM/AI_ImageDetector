@@ -1,0 +1,58 @@
+2500 images: clean real/fake 600/650, distorted 600/650
+
+ROC AUC                          clean        robust (distorted)                       all
+paper            0.3858 [0.351, 0.417]     0.3995 [0.369, 0.431]     0.3975 [0.375, 0.420]
+center           0.6261 [0.596, 0.655]     0.5850 [0.555, 0.617]     0.6054 [0.583, 0.626]
+both             0.7109 [0.681, 0.738]     0.6487 [0.618, 0.679]     0.6792 [0.660, 0.699]
+tiles_mean       0.5932 [0.563, 0.623]     0.6285 [0.596, 0.659]     0.6113 [0.590, 0.632]
+tiles_drop       0.6170 [0.587, 0.645]     0.6351 [0.603, 0.666]     0.6258 [0.605, 0.646]
+tiles_vote       0.5626 [0.530, 0.593]     0.5916 [0.560, 0.622]     0.5739 [0.553, 0.596]
+tiles_attn       0.5733 [0.541, 0.605]     0.5968 [0.565, 0.627]     0.5806 [0.558, 0.602]
+ensemble         0.6586 [0.629, 0.686]     0.6457 [0.616, 0.675]     0.6517 [0.631, 0.672]
+
+threshold 0.5: % real correct / % fake detected / balanced acc
+paper        clean   92.0 /   3.2 /  47.6    distorted   71.2 /  17.4 /  44.3
+center       clean   52.2 /  63.7 /  57.9    distorted   43.8 /  68.5 /  56.1
+both         clean   64.5 /  64.9 /  64.7    distorted   57.8 /  62.6 /  60.2
+tiles_mean   clean   52.3 /  60.8 /  56.6    distorted   50.0 /  67.2 /  58.6
+tiles_drop   clean   56.2 /  58.5 /  57.3    distorted   51.5 /  67.4 /  59.4
+tiles_vote   clean   41.0 /  66.5 /  53.7    distorted   26.2 /  81.4 /  53.8
+tiles_attn   clean   37.2 /  67.1 /  52.1    distorted   46.8 /  66.8 /  56.8
+ensemble     clean   56.7 /  63.2 /  59.9    distorted   54.3 /  66.2 /  60.2
+
+threshold 0.75: % real correct / % fake detected / balanced acc
+paper        clean   95.5 /   1.7 /  48.6    distorted   78.2 /  11.5 /  44.9
+center       clean   80.7 /  37.4 /  59.0    distorted   69.7 /  39.5 /  54.6
+both         clean   86.5 /  37.5 /  62.0    distorted   81.8 /  34.9 /  58.4
+tiles_mean   clean   75.0 /  36.2 /  55.6    distorted   69.5 /  49.7 /  59.6
+tiles_drop   clean   79.7 /  33.7 /  56.7    distorted   72.3 /  46.6 /  59.5
+tiles_vote   clean   78.5 /  26.0 /  52.2    distorted   55.8 /  57.7 /  56.8
+tiles_attn   clean   45.8 /  60.2 /  53.0    distorted   58.2 /  53.7 /  55.9
+ensemble     clean   85.8 /  34.2 /  60.0    distorted   77.5 /  40.3 /  58.9
+
+AUC on images whose distortion chain contains X (chains mix 1-5 distortions, so effects overlap)
+                               real/fake      center        both  tiles_mean  tiles_drop    ensemble
+downscale                        425/501       0.574       0.645       0.627       0.634       0.645
+watermark                        209/239       0.583       0.642       0.627       0.633       0.645
+brighten                         141/145       0.613       0.675       0.657       0.662       0.673
+lensblur                         110/156       0.620       0.668       0.644       0.651       0.668
+jpeg_ai                            74/80       0.504       0.561       0.582       0.589       0.579
+cheng2020                          65/87       0.542       0.621       0.614       0.618       0.623
+jpeg                               70/80       0.579       0.672       0.636       0.642       0.659
+jpeg2000                           59/83       0.527       0.628       0.642       0.657       0.642
+jpeg_recompression_2               51/61       0.460       0.577       0.576       0.581       0.588
+randomaspectcrop                   47/58       0.563       0.596       0.529       0.539       0.556
+randomcrop                         51/53       0.606       0.666       0.587       0.593       0.623
+jpeg_recompression_1               53/43       0.528       0.597       0.611       0.618       0.620
+wmforger                           53/38       0.512       0.598       0.584       0.592       0.596
+adv_embed_resnet                   41/49       0.618       0.670       0.693       0.689       0.690
+adv_embed_clip                     45/44       0.509       0.549       0.557       0.563       0.551
+shotnoise                          42/45       0.559       0.633       0.593       0.595       0.625
+jpeg_recompression_comb_jpegai     40/46       0.465       0.539       0.498       0.507       0.520
+isonoise                           47/38       0.571       0.681       0.596       0.610       0.640
+perspective                        37/45       0.523       0.602       0.610       0.605       0.604
+impulsenoise                       41/39       0.542       0.657       0.665       0.674       0.672
+randomtonecurve                    33/39       0.681       0.699       0.695       0.703       0.715
+clahe                              32/36       0.576       0.649       0.627       0.637       0.633
+colorsat                           24/41       0.534       0.629       0.682       0.674       0.672
+rgbshift                           42/16       0.580       0.635       0.548       0.568       0.601

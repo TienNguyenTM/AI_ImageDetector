@@ -1,0 +1,62 @@
+train 14157 (real 6793, fake 7364)  val 1572
+[center] best val balanced acc 90.20 at epoch 95
+[both] best val balanced acc 93.51 at epoch 79
+[tiles_mean] best val balanced acc 95.94 at epoch 94
+[tiles_drop] best val balanced acc 95.91 at epoch 87
+[tiles_vote] best val balanced acc 91.64 at epoch 99
+[tiles_attn] best val balanced acc 94.45 at epoch 99
+
+method            core_test AP/bal    reddit_test AP/bal          mine7 AP/bal
+center              94.82 /  83.92        91.97 /  83.07       100.00 /  87.50
+both                98.21 /  90.77        95.64 /  89.37       100.00 / 100.00
+tiles_mean          98.57 /  90.26        97.45 /  92.80       100.00 /  83.33
+tiles_drop          98.64 /  90.55        97.67 /  93.23       100.00 /  83.33
+tiles_vote          93.22 /  82.59        97.20 /  93.73        91.67 /  75.00
+tiles_attn          97.36 /  86.48        91.80 /  86.77       100.00 / 100.00
+
+real_ok / fake_ok at threshold 0.5
+center           core_test  74.9/ 92.9   reddit_test  90.0/ 76.1         mine7  75.0/100.0
+both             core_test  85.5/ 96.1   reddit_test  91.7/ 87.0         mine7 100.0/100.0
+tiles_mean       core_test  82.3/ 98.2   reddit_test  92.7/ 92.9         mine7 100.0/ 66.7
+tiles_drop       core_test  82.9/ 98.2   reddit_test  93.1/ 93.4         mine7 100.0/ 66.7
+tiles_vote       core_test  68.3/ 96.9   reddit_test  91.2/ 96.3         mine7  50.0/100.0
+tiles_attn       core_test  76.2/ 96.8   reddit_test  87.3/ 86.2         mine7 100.0/100.0
+
+core_test: % correct per source            center        both  tiles_mean  tiles_drop  tiles_vote  tiles_attn
+  real imagenet (1500)                          55.1        76.2        67.3        68.3        37.7        60.1
+  real docci (1500)                             94.7        94.7        97.3        97.4        98.9        92.2
+  fake gpt-image-1.5 (656)                      91.6        98.2        98.3        98.3        95.0        95.9
+  fake nano-banana-pro (386)                    89.9        95.6        98.4        99.2        99.7        97.2
+  fake midjourney-7 (300)                       97.0        97.0       100.0        99.7        99.7        99.3
+  fake recraft-v3 (100)                        100.0        95.0       100.0       100.0       100.0       100.0
+  fake veo-3 (100)                              98.0        99.0        99.0        99.0        99.0        95.0
+  fake z-image-turbo (100)                      92.0        91.0        93.0        92.0        99.0        94.0
+  fake flux.2-klein-9b (100)                    89.0        91.0        97.0        96.0        98.0        96.0
+  fake aurora-20-1-25 (100)                     85.0        79.0        97.0        94.0        98.0        94.0
+  fake illustrious (100)                       100.0       100.0       100.0       100.0       100.0       100.0
+  fake ernie-image-turbo (100)                  99.0        98.0       100.0       100.0       100.0       100.0
+  fake lumina-17-2-25 (100)                     99.0        99.0        99.0        99.0       100.0       100.0
+  fake wan-video-2.5 (100)                      97.0       100.0       100.0       100.0       100.0       100.0
+  fake ideogram-2.0 (100)                      100.0        99.0       100.0       100.0       100.0       100.0
+  fake ernie-image (100)                        98.0        97.0        99.0        99.0        99.0        99.0
+  fake seedream-v5.0 (100)                      65.0        91.0        92.0        93.0        64.0        78.0
+  fake frames-23-1-25 (100)                     93.0        92.0       100.0       100.0       100.0       100.0
+  fake sora-2 (100)                             88.0        98.0        97.0        98.0        93.0        95.0
+  fake halfmoon-4-4-25 (100)                    99.0       100.0       100.0       100.0       100.0       100.0
+  fake recraft-v2 (100)                         99.0        99.0       100.0       100.0       100.0       100.0
+  fake gpt-image-2 (44)                         79.5        84.1        79.5        81.8        81.8        84.1
+
+reddit_test: % correct per source            center        both  tiles_mean  tiles_drop  tiles_vote  tiles_attn
+  real reddit-real (1500)                       90.0        91.7        92.7        93.1        91.2        87.3
+  fake reddit-fake (1500)                       76.1        87.0        92.9        93.4        96.3        86.2
+
+mine7: % correct per source            center        both  tiles_mean  tiles_drop  tiles_vote  tiles_attn
+  real mine-real (4)                            75.0       100.0       100.0       100.0        50.0       100.0
+  fake mine-ai (3)                             100.0       100.0        66.7        66.7       100.0       100.0
+    AI2.png                      fake         0.958       0.960       0.972       0.958       0.953       0.986
+    Ai1.png                      fake         0.558       0.749       0.863       0.859       0.761       0.982
+    Ai3.png                      fake         0.616       0.546       0.379       0.360       0.564       0.627
+    IMG_7103.jpg                 real         0.520       0.466       0.159       0.208       0.402       0.004
+    IMG_7104.jpg                 real         0.041       0.035       0.055       0.074       0.269       0.004
+    anhMatlabSnippingtool.png    real         0.314       0.170       0.243       0.260       0.601       0.142
+    anhmatlab.png                real         0.236       0.137       0.265       0.276       0.536       0.184

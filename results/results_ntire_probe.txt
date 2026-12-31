@@ -1,0 +1,8 @@
+center       clean 0.861  distorted 0.726
+both         clean 0.892  distorted 0.780
+tiles_mean   clean 0.928  distorted 0.785
+
+trained on ntire_train (10,000 images), scored on the test set | 5-fold CV inside ntire_train
+center       clean 0.777  distorted 0.605   |   clean 0.952  distorted 0.878
+both         clean 0.802  distorted 0.655   |   clean 0.973  distorted 0.926
+tiles_mean   clean 0.836  distorted 0.640   |   clean 0.983  distorted 0.939

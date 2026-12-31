@@ -1,0 +1,83 @@
+
+===== both   (AP is threshold-free: core_test 98.21, reddit(other half) 95.59, mine7 100.00)
+  default 0.5          t=0.500
+      core_test            real  85.5  fake  96.1  bal  90.8
+      reddit(other half)   real  91.6  fake  86.5  bal  89.0
+      local_test           detected  96.8%
+      mine7                real 100.0  fake 100.0  bal 100.0
+  trainval/bal         t=0.495
+      core_test            real  85.1  fake  96.2  bal  90.7
+      reddit(other half)   real  91.6  fake  86.7  bal  89.1
+      local_test           detected  96.8%
+      mine7                real 100.0  fake 100.0  bal 100.0
+  trainval/fpr5        t=0.523
+      core_test            real  86.8  fake  95.7  bal  91.3
+      reddit(other half)   real  92.8  fake  85.3  bal  89.0
+      local_test           detected  96.8%
+      mine7                real 100.0  fake 100.0  bal 100.0
+  reddit_cal/bal       t=0.412
+      core_test            real  80.2  fake  97.2  bal  88.7
+      reddit(other half)   real  89.2  fake  90.0  bal  89.6
+      local_test           detected  96.8%
+      mine7                real  75.0  fake 100.0  bal  87.5
+  reddit_cal/fpr5      t=0.611
+      core_test            real  90.7  fake  93.8  bal  92.3
+      reddit(other half)   real  96.0  fake  79.9  bal  88.0
+      local_test           detected  95.5%
+      mine7                real 100.0  fake  66.7  bal  83.3
+
+===== tiles_mean   (AP is threshold-free: core_test 98.57, reddit(other half) 96.98, mine7 100.00)
+  default 0.5          t=0.500
+      core_test            real  82.3  fake  98.2  bal  90.3
+      reddit(other half)   real  92.0  fake  92.7  bal  92.3
+      local_test           detected  98.1%
+      mine7                real 100.0  fake  66.7  bal  83.3
+  trainval/bal         t=0.482
+      core_test            real  81.6  fake  98.4  bal  90.0
+      reddit(other half)   real  90.9  fake  93.6  bal  92.3
+      local_test           detected  98.1%
+      mine7                real 100.0  fake  66.7  bal  83.3
+  trainval/fpr5        t=0.426
+      core_test            real  79.1  fake  98.7  bal  88.9
+      reddit(other half)   real  89.3  fake  94.8  bal  92.1
+      local_test           detected  98.7%
+      mine7                real 100.0  fake  66.7  bal  83.3
+  reddit_cal/bal       t=0.465
+      core_test            real  80.9  fake  98.5  bal  89.7
+      reddit(other half)   real  90.4  fake  94.0  bal  92.2
+      local_test           detected  98.1%
+      mine7                real 100.0  fake  66.7  bal  83.3
+  reddit_cal/fpr5      t=0.605
+      core_test            real  86.2  fake  97.2  bal  91.7
+      reddit(other half)   real  95.4  fake  89.1  bal  92.3
+      local_test           detected  95.5%
+      mine7                real 100.0  fake  66.7  bal  83.3
+
+===== ensemble   (AP is threshold-free: core_test 98.68, reddit(other half) 97.07, mine7 100.00)
+  default 0.5          t=0.500
+      core_test            real  84.9  fake  97.8  bal  91.3
+      reddit(other half)   real  93.2  fake  90.6  bal  91.9
+      local_test           detected  97.4%
+      mine7                real 100.0  fake  66.7  bal  83.3
+  trainval/bal         t=0.486
+      core_test            real  84.2  fake  98.0  bal  91.1
+      reddit(other half)   real  92.6  fake  91.5  bal  92.1
+      local_test           detected  97.4%
+      mine7                real 100.0  fake  66.7  bal  83.3
+  trainval/fpr5        t=0.478
+      core_test            real  83.9  fake  98.1  bal  91.0
+      reddit(other half)   real  92.5  fake  91.8  bal  92.1
+      local_test           detected  97.4%
+      mine7                real 100.0  fake  66.7  bal  83.3
+  reddit_cal/bal       t=0.478
+      core_test            real  83.9  fake  98.1  bal  91.0
+      reddit(other half)   real  92.5  fake  91.8  bal  92.1
+      local_test           detected  97.4%
+      mine7                real 100.0  fake  66.7  bal  83.3
+  reddit_cal/fpr5      t=0.504
+      core_test            real  85.1  fake  97.8  bal  91.4
+      reddit(other half)   real  93.4  fake  90.6  bal  92.0
+      local_test           detected  97.4%
+      mine7                real 100.0  fake  66.7  bal  83.3
+
+mine7 scores (ensemble): AI2.png=0.97, Ai1.png=0.81, Ai3.png=0.46, IMG_7103.jpg=0.31, IMG_7104.jpg=0.05, anhMatlabSni=0.21, anhmatlab.pn=0.20
